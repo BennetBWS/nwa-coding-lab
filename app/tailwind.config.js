@@ -4,19 +4,22 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink:    "#0A0A0F",
-        ink2:   "#12121A",
-        ink3:   "#1A1A24",
-        line:   "#2A2A38",
-        text:   "#E8E8F0",
-        muted:  "#8A8A98",
-        accent: "#00E5A0",
-        accent2:"#5B8DEF",
+        bg:     "#FBFBFD",
+        bg2:    "#F5F5F7",
+        text:   "#1D1D1F",
+        muted:  "#86868B",
+        line:   "#D2D2D7",
+        accent: "#0071E3",
+        "accent-hover": "#0077ED",
       },
       fontFamily: {
-        display: ["'Cormorant Garamond'", "serif"],
-        sans:    ["'Inter'", "system-ui", "sans-serif"],
-        jp:      ["'Noto Sans JP'", "sans-serif"],
+        display: ["'Inter Tight'", "-apple-system", "'SF Pro Display'", "system-ui", "sans-serif"],
+        sans:    ["'Inter Tight'", "-apple-system", "'SF Pro Display'", "system-ui", "sans-serif"],
+        jp:      ["'Hiragino Kaku Gothic ProN'", "'Noto Sans JP'", "sans-serif"],
+      },
+      letterSpacing: {
+        "tight-apple": "-0.02em",
+        "tighter-apple": "-0.04em",
       },
     },
   },
