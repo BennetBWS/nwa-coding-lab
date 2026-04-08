@@ -443,7 +443,56 @@
       "techStack": ["HTML", "CSS"],
       "freelanceValue": "自分のポートフォリオページ、簡易プロフィールページ案件。相場：20,000〜50,000円",
       "demoUrl": "/demo/P01-my-profile/",
-      "thumbnail": "/thumbnails/P01.jpg"
+      "thumbnail": "/thumbnails/P01.jpg",
+      "client": {
+        "companyName": "田中 ゆき",
+        "industry": "フリーランスWebデザイナー",
+        "contactPerson": "田中 ゆき",
+        "contactRole": "本人",
+        "projectType": "新規制作",
+        "budget": 30000,
+        "deadline": "1週間",
+        "background": "新しい仕事の問い合わせ用に、シンプルな自己紹介サイトが欲しい。古い雑誌やZINEのようなエディトリアルな雰囲気が好み。",
+        "requirements": [
+          "写真と簡単なプロフィールが載せられる1ページ構成",
+          "タイポグラフィが主役の静かなデザイン",
+          "スマホでも美しく読めること"
+        ],
+        "personality": "言葉を選ぶタイプ。装飾過多を嫌い、余白と書体で語るデザインを好む。",
+        "mustAvoid": ["派手なグラデーション", "アニメーション過剰", "テンプレ感"],
+        "successMetric": "問い合わせフォームから月1件以上の新規案件相談が来ること",
+        "directionNotes": "Pinterestで集めたエディトリアル系の参考画像を共有します。Frauncesっていうフォントが気になってて、もし使えたら嬉しいです。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 構造設計", "duration": "30分", "description": "完成形を見ながら、どんなHTMLタグを使うかをノートに書き出す。section, article, headerなど。", "deliverable": "HTML構造のラフスケッチ"},
+          {"title": "Step 2: HTML骨組み", "duration": "60分", "description": "スタイルなしでHTMLだけを書く。コンテンツが正しい順序で表示されることを確認。", "deliverable": "プレーンなHTMLファイル"},
+          {"title": "Step 3: タイポグラフィ設定", "duration": "45分", "description": "Google Fontsを読み込み、見出しと本文のフォントサイズ・行間を整える。", "deliverable": "文字組みが整ったページ"},
+          {"title": "Step 4: 装飾とレイアウト", "duration": "90分", "description": "罫線、余白、グリッドレイアウトを実装。エディトリアルな雰囲気を作る。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ対応", "duration": "45分", "description": "メディアクエリでスマホ表示を整える。PCとスマホで両方崩れないことを確認。", "deliverable": "完成版"}
+        ],
+        "checklist": [
+          "HTMLがセマンティックなタグで構成されている",
+          "全画像にalt属性が設定されている",
+          "見出しレベル（h1-h6）が論理的に使われている",
+          "Frauncesフォントが正しく読み込まれている",
+          "PCで崩れずに表示される",
+          "スマホ（375px幅）で崩れない",
+          "罫線や余白がクライアントの好みに合っている",
+          "テキストが読みやすい行間・サイズになっている",
+          "色のコントラストが十分（背景と文字が区別できる）",
+          "完成形を見て『これは自分が作った』と胸を張れる"
+        ],
+        "submission": {
+          "method": "Discord #提出-portfolio チャンネルに以下を投稿",
+          "format": [
+            "デプロイURL（Vercel or Netlify、無料でOK）",
+            "GitHubリポジトリURL",
+            "実装で工夫した点を3つ箇条書きで",
+            "クライアントへの提案メッセージ案（実際に納品するつもりで）"
+          ]
+        }
+      }
     },
     {
       "id": "P02",
@@ -458,7 +507,56 @@
       "techStack": ["HTML", "CSS"],
       "freelanceValue": "フォトグラファー・クリエイターポートフォリオ。相場：50,000〜120,000円",
       "demoUrl": "/demo/P02-lens-gallery/",
-      "thumbnail": "/thumbnails/P02.jpg"
+      "thumbnail": "/thumbnails/P02.jpg",
+      "client": {
+        "companyName": "佐々木 玲奈",
+        "industry": "フォトグラファー",
+        "contactPerson": "佐々木 玲奈",
+        "contactRole": "本人",
+        "projectType": "新規制作",
+        "budget": 80000,
+        "deadline": "2週間",
+        "background": "来月の個展に合わせて、自分の作品をオンラインでも見せたい。装飾は不要、写真の質感を活かせるシンプルな構成希望。",
+        "requirements": [
+          "写真をグリッドで見せる構成",
+          "モノクロを基調とした硬派なデザイン",
+          "クリックで拡大表示ができると嬉しい（任意）"
+        ],
+        "personality": "寡黙、審美眼が鋭い、説明よりも『見せる』ことを重視。",
+        "mustAvoid": ["カラフルな配色", "ポップなフォント", "余計な説明文"],
+        "successMetric": "個展来場者の半数以上がサイトを見て『また撮ってもらいたい』と感じること",
+        "directionNotes": "私が憧れているのは『Toiletpaper』や『Apartamento』のような雑誌の世界観。Webでこれを実現してくれたら最高です。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: ギャラリー設計", "duration": "20分", "description": "写真の枚数・サイズバリエーション・配置パターンをスケッチ。tall/wideの組み合わせを考える。", "deliverable": "ギャラリーグリッドのラフスケッチ"},
+          {"title": "Step 2: HTML骨組み", "duration": "40分", "description": "figure/figcaptionで画像群をマークアップ。セマンティックな構造を意識。", "deliverable": "プレーンなHTMLファイル"},
+          {"title": "Step 3: 黒背景＋タイポ", "duration": "40分", "description": "ダーク配色の設定、DM Serif Displayの読み込み、ヒーローの巨大テキスト配置。", "deliverable": "黒背景に白文字のベース"},
+          {"title": "Step 4: CSS Gridギャラリー", "duration": "60分", "description": "grid-template-columnsとgrid-row: spanでマサンリー風のレイアウトを組む。object-fitで画像をトリミング。", "deliverable": "ギャラリー完成"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "40分", "description": "3カラム→2カラム→1カラムの切り替え。ホバーでgrayscale解除エフェクト追加。", "deliverable": "完成版"}
+        ],
+        "checklist": [
+          "figure/figcaptionが正しく使われている",
+          "全画像にalt属性が設定されている",
+          "CSS Gridでマサンリー風の配置になっている",
+          "object-fit: coverで画像が正しくトリミングされている",
+          "黒背景に白テキストのコントラストが十分",
+          "PC（3カラム）で美しく表示される",
+          "タブレット（2カラム）で崩れない",
+          "スマホ（1カラム）で崩れない",
+          "ホバー時にgrayscaleが解除される",
+          "写真が主役になっている（装飾が邪魔していない）"
+        ],
+        "submission": {
+          "method": "Discord #提出-portfolio チャンネルに以下を投稿",
+          "format": [
+            "デプロイURL（Vercel or Netlify、無料でOK）",
+            "GitHubリポジトリURL",
+            "実装で工夫した点を3つ箇条書きで",
+            "クライアントへの提案メッセージ案（実際に納品するつもりで）"
+          ]
+        }
+      }
     },
     {
       "id": "P03",
@@ -473,7 +571,58 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "クリエイターポートフォリオ・個人事業主LP。相場：100,000〜250,000円",
       "demoUrl": "/demo/P03-designer-folio/",
-      "thumbnail": "/thumbnails/P03.jpg"
+      "thumbnail": "/thumbnails/P03.jpg",
+      "client": {
+        "companyName": "Studio Noir",
+        "industry": "アートディレクション・ブランディング",
+        "contactPerson": "黒田 蓮",
+        "contactRole": "代表 / ディレクター",
+        "projectType": "新規制作",
+        "budget": 250000,
+        "deadline": "1ヶ月",
+        "background": "事務所立ち上げ3年目で、ようやく実績が溜まってきた。攻めたデザインのポートフォリオサイトで、業界内の知名度を上げたい。",
+        "requirements": [
+          "12案件以上を見せられる作品グリッド",
+          "クリックで詳細が見られるモーダル機能",
+          "90年代のテックノアール的な雰囲気",
+          "他のデザイン事務所サイトと完全に差別化できること"
+        ],
+        "personality": "尖ってる、David Carsonに影響を受けている、安全な選択を嫌う。",
+        "mustAvoid": ["Bootstrap感", "中央寄せの単調なレイアウト", "Apple風のミニマル"],
+        "successMetric": "サイトを見た企業から月3件以上のブランディング案件相談が来ること",
+        "directionNotes": "ブラウザを開いた瞬間に『なんだこれ』って思わせたい。グリッチ、ノイズ、不規則なレイアウト、なんでもアリです。攻めてください。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: グリッド設計", "duration": "60分", "description": "12カラムGridの配置計画を紙にスケッチ。span 4 / span 8のバリエーションを試す。モーダルの構造も設計。", "deliverable": "グリッド配置図 + モーダル構造図"},
+          {"title": "Step 2: HTML＋モーダル構造", "duration": "90分", "description": "セクション構造とモーダルのHTMLを書く。data属性でカード情報を管理。aria-hiddenも忘れずに。", "deliverable": "完全なHTMLファイル"},
+          {"title": "Step 3: ダーク配色＋テクスチャ", "duration": "90分", "description": "深紺背景、ノイズテクスチャ（SVG filter）、タイポグラフィを実装。text-strokeで名前のアウトラインも。", "deliverable": "ビジュアルベース完成"},
+          {"title": "Step 4: JavaScript モーダル", "duration": "90分", "description": "カードクリック → モーダル表示のロジックを実装。ESCキー・オーバーレイクリックでの閉じ処理も。", "deliverable": "モーダル機能完成"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "12カラム→2カラム→1カラム切り替え。モーダルのスマホ対応。ホバーエフェクトの磨き込み。", "deliverable": "完成版"}
+        ],
+        "checklist": [
+          "12カラムGridで不規則なレイアウトが実現できている",
+          "モーダルが正しく開閉する",
+          "ESCキーでモーダルが閉じる",
+          "オーバーレイクリックでモーダルが閉じる",
+          "aria-hidden属性が正しく切り替わっている",
+          "ノイズテクスチャがbody::afterで表示されている",
+          "-webkit-text-strokeが適用されている",
+          "PCで12カラムGridが崩れない",
+          "スマホでモーダルが正しく表示される",
+          "ホバー時に画像がscaleする",
+          "クライアントの『攻めた』要望に応えられている"
+        ],
+        "submission": {
+          "method": "Discord #提出-portfolio チャンネルに以下を投稿",
+          "format": [
+            "デプロイURL（Vercel or Netlify、無料でOK）",
+            "GitHubリポジトリURL",
+            "実装で工夫した点を3つ箇条書きで",
+            "クライアントへの提案メッセージ案（実際に納品するつもりで）"
+          ]
+        }
+      }
     },
     {
       "id": "P04",
@@ -488,7 +637,58 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "セミナー・イベント・ウェビナーLP。相場：100,000〜250,000円",
       "demoUrl": "/demo/P04-seminar-2026/",
-      "thumbnail": "/thumbnails/P04.jpg"
+      "thumbnail": "/thumbnails/P04.jpg",
+      "client": {
+        "companyName": "一般社団法人 未来教育協会",
+        "industry": "教育・人材育成",
+        "contactPerson": "山本 浩司",
+        "contactRole": "事務局長",
+        "projectType": "新規制作（イベントLP）",
+        "budget": 180000,
+        "deadline": "3週間",
+        "background": "高校生向けのキャリア教育セミナーを開催する。今年は1000名規模を目指していて、若者の心に刺さるLPが必要。",
+        "requirements": [
+          "開催日までのカウントダウン表示",
+          "登壇者紹介、タイムテーブル、料金プラン",
+          "申込フォームへの導線が明確",
+          "若者ウケする攻めたデザイン（ブルータリスト系希望）"
+        ],
+        "personality": "真面目だが新しいものを取り入れる柔軟さがある。前年比150%の集客が目標。",
+        "mustAvoid": ["お役所感", "古い印象", "大人向けすぎるトーン"],
+        "successMetric": "LPからの申込が500件以上集まること",
+        "directionNotes": "去年は普通の白背景LPで300名集客でした。今年は完全に振り切ったデザインで勝負したいです。マスタード色とか、新聞みたいな構成、面白そうですね。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: セクション設計", "duration": "60分", "description": "ヒーロー、スピーカー、スケジュール、登録の4セクション構造を設計。カウントダウンのロジックを整理。", "deliverable": "セクション構成図 + カウントダウン仕様"},
+          {"title": "Step 2: HTML構造", "duration": "90分", "description": "ヒーロー→スピーカー→スケジュール→登録の順でマークアップ。フォームのinput/buttonも作る。", "deliverable": "完全なHTMLファイル"},
+          {"title": "Step 3: ブルータリストCSS", "duration": "120分", "description": "太罫線3px、Big Shoulders Display、マスタード配色を実装。斜めストライプの背景装飾も。", "deliverable": "ビジュアルベース完成"},
+          {"title": "Step 4: JavaScript", "duration": "60分", "description": "requestAnimationFrameでカウントダウンタイマーを実装。padStartで桁揃え。", "deliverable": "カウントダウン動作"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "90分", "description": "4カラム→2カラム→1カラム切り替え。フォームのスマホ対応。CTAホバーエフェクト。", "deliverable": "完成版"}
+        ],
+        "checklist": [
+          "カウントダウンが正しい日時までカウントしている",
+          "requestAnimationFrameで滑らかに更新されている",
+          "スピーカーグリッドが4カラムで表示される",
+          "タイムテーブルが2日分並列で表示される",
+          "料金プラン3種が比較しやすく並んでいる",
+          "申込フォームのinputとbuttonが結合デザインになっている",
+          "太罫線（3px）でセクションが区切られている",
+          "PCで崩れない",
+          "スマホ（375px幅）で崩れない",
+          "CTAボタンのホバーが効いている",
+          "クライアントの『若者ウケ × ブルータリスト』要望に応えている"
+        ],
+        "submission": {
+          "method": "Discord #提出-portfolio チャンネルに以下を投稿",
+          "format": [
+            "デプロイURL（Vercel or Netlify、無料でOK）",
+            "GitHubリポジトリURL",
+            "実装で工夫した点を3つ箇条書きで",
+            "クライアントへの提案メッセージ案（実際に納品するつもりで）"
+          ]
+        }
+      }
     }
   ]
 }

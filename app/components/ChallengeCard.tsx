@@ -17,6 +17,7 @@ export default function ChallengeCard({
   variant = "light",
 }: ChallengeCardProps) {
   const isDark = variant === "dark";
+  const demoSrc = `/demo/${challenge.id}-${challenge.slug}/index.html`;
 
   return (
     <Link
@@ -27,18 +28,28 @@ export default function ChallengeCard({
           : "bg-bg border border-line hover:border-muted"
       }`}
     >
-      {/* Thumbnail area */}
-      <div
-        className="h-40 flex items-center justify-center"
-        style={{
-          backgroundColor: isDark
-            ? `${category.color}15`
-            : `${category.color}08`,
-        }}
-      >
-        <span className="text-5xl opacity-40 group-hover:opacity-60 transition-opacity duration-200">
-          {category.icon}
-        </span>
+      {/* Thumbnail — iframe preview */}
+      <div className={`relative aspect-[16/9] overflow-hidden ${isDark ? "bg-white/5" : "bg-bg2"}`}>
+        <iframe
+          src={demoSrc}
+          className="absolute top-0 left-0 pointer-events-none select-none border-0"
+          style={{
+            width: "1440px",
+            height: "810px",
+            transform: "scale(0.278)",
+            transformOrigin: "top left",
+          }}
+          loading="lazy"
+          tabIndex={-1}
+          sandbox="allow-scripts allow-same-origin"
+          title={challenge.title}
+        />
+        {/* Hover overlay */}
+        <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-colors duration-300 flex items-center justify-center">
+          <span className="text-white text-xs font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300 tracking-wide">
+            View Challenge →
+          </span>
+        </div>
       </div>
 
       {/* Content */}
@@ -48,7 +59,7 @@ export default function ChallengeCard({
           <LevelBadge name={level.name} color={level.color} variant={variant} />
         </div>
         <div className="flex items-center gap-2 mb-1">
-          <span className={`text-[11px] font-mono ${isDark ? "text-white/50" : "text-muted"}`}>
+          <span className={`text-[11px] font-mono ${isDark ? "text-white/60" : "text-muted"}`}>
             {challenge.id}
           </span>
         </div>
@@ -61,16 +72,16 @@ export default function ChallengeCard({
         >
           {challenge.title}
         </h3>
-        <p className={`text-sm mb-3 ${isDark ? "text-white/60" : "text-muted"}`}>
+        <p className={`text-sm mb-3 ${isDark ? "text-white/70" : "text-muted"}`}>
           {challenge.subtitle}
         </p>
-        <p className={`text-sm line-clamp-2 mb-4 leading-relaxed ${isDark ? "text-white/50" : "text-muted/80"}`}>
+        <p className={`text-sm line-clamp-2 mb-4 leading-relaxed ${isDark ? "text-white/60" : "text-muted/80"}`}>
           {challenge.description}
         </p>
 
         <div
           className={`flex items-center justify-between text-[11px] pt-3 border-t ${
-            isDark ? "text-white/40 border-white/10" : "text-muted border-line"
+            isDark ? "text-white/50 border-white/10" : "text-muted border-line"
           }`}
         >
           <span>{challenge.techStack.join(" / ")}</span>
