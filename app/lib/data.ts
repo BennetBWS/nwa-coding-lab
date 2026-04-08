@@ -1,4 +1,4 @@
-import data from "@/../metadata/challenges.json";
+import data from "@/metadata/challenges.json";
 import type { ChallengesData, Challenge, Category, Level, CategoryId, LevelId } from "./types";
 
 const challengesData = data as ChallengesData;

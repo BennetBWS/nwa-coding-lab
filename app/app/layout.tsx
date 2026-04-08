@@ -34,9 +34,9 @@ export default function RootLayout({
       lang="ja"
       className={`${interTight.variable} ${notoSansJP.variable}`}
     >
-      <body>
+      <body className="m-0 p-0 overflow-x-hidden">
         <Header />
-        <main>{children}</main>
+        <main className="m-0 p-0">{children}</main>
         <Footer />
       </body>
     </html>

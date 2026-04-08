@@ -3,14 +3,23 @@
 @tailwind utilities;
 
 @layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+  }
+
   html {
     scroll-behavior: smooth;
+    min-height: 100vh;
+    min-height: 100svh;
   }
 
   body {
-    @apply bg-bg text-text antialiased;
+    @apply bg-black text-text antialiased;
     font-family: 'Inter Tight', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, system-ui, sans-serif;
     font-feature-settings: "ss01", "cv11";
+    min-height: 100vh;
+    min-height: 100svh;
   }
 
   ::selection {
