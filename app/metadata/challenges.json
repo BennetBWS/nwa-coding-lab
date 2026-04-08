@@ -98,7 +98,46 @@
       "techStack": ["HTML", "CSS"],
       "freelanceValue": "地方居酒屋のリニューアル案件。相場：80,000〜150,000円",
       "demoUrl": "/demo/F02-izakaya-hotaru/",
-      "thumbnail": "/thumbnails/F02.jpg"
+      "thumbnail": "/thumbnails/F02.jpg",
+      "client": {
+        "companyName": "酒蔵 蛍",
+        "industry": "居酒屋",
+        "contactPerson": "山田 誠一",
+        "contactRole": "店主",
+        "projectType": "リニューアル",
+        "budget": 120000,
+        "deadline": "1ヶ月",
+        "background": "10年続く老舗居酒屋。常連は固いが新規客が減ってきた。Instagram経由で20-30代に来てもらえるサイトに作り変えたい。",
+        "requirements": ["店の世界観（夜の暗がり、暖色照明）が伝わるデザイン", "メニューと店舗情報、アクセスがすぐ分かる", "予約導線（電話と外部予約サイト）"],
+        "personality": "頑固一徹、料理と酒に対するこだわりが強い",
+        "mustAvoid": ["明るすぎる配色", "ポップな印象", "若者向けすぎる軽さ"],
+        "successMetric": "新規来店客数を月20%増やす",
+        "directionNotes": "うちは『神楽坂の隠れ家』みたいな雰囲気を目指してる。和紙の質感とか、行灯の暖かさを表現できると嬉しい。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 世界観設計", "duration": "30分", "description": "ダーク配色のカラーパレットと和風フォントの組み合わせを確認。参考サイトを観察。", "deliverable": "カラーパレットメモ"},
+          {"title": "Step 2: HTML骨組み", "duration": "60分", "description": "ヘッダー→ヒーロー→About→メニュー→ギャラリー→Access→フッターのセクション構造を作る。", "deliverable": "プレーンなHTML"},
+          {"title": "Step 3: ダーク配色＋タイポ", "duration": "90分", "description": "CSS変数で暗い配色を設定。Shippori Mincho / Zen Old Minchoの読み込みと適用。", "deliverable": "配色とフォントが整ったページ"},
+          {"title": "Step 4: レイアウト＋装飾", "duration": "120分", "description": "2カラムGrid、メニュー価格表、ギャラリーのtall/wide配置。縦書きテキスト。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "768px / 480pxブレイクポイント。ホバーエフェクト、画像フィルタの調整。", "deliverable": "完成版"}
+        ],
+        "checklist": [
+          "ダーク配色で文字が読みやすい（コントラスト十分）",
+          "ヒーロー画像にグラデーションオーバーレイが適用されている",
+          "メニュー価格表がドット線で繋がっている",
+          "CSS Gridでギャラリーが配置されている",
+          "dl/dt/ddで店舗情報が構造化されている",
+          "PCで崩れない",
+          "スマホ（375px幅）で崩れない",
+          "画像にフィルタ処理が適用されている",
+          "クライアントの『隠れ家感』要望に応えている"
+        ],
+        "submission": {
+          "method": "Discord #提出-food チャンネルに以下を投稿",
+          "format": ["デプロイURL", "GitHubリポジトリURL", "実装で工夫した点を3つ", "クライアントへの提案メッセージ案"]
+        }
+      }
     },
     {
       "id": "F03",
@@ -113,7 +152,46 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "レストランチェーン店舗紹介ページ。相場：100,000〜200,000円",
       "demoUrl": "/demo/F03-trattoria-sole/",
-      "thumbnail": "/thumbnails/F03.jpg"
+      "thumbnail": "/thumbnails/F03.jpg",
+      "client": {
+        "companyName": "Trattoria Sole",
+        "industry": "イタリアンレストラン",
+        "contactPerson": "Marco Rossi（マルコ・ロッシ）",
+        "contactRole": "オーナーシェフ",
+        "projectType": "新規制作",
+        "budget": 180000,
+        "deadline": "3週間",
+        "background": "ナポリ出身のシェフが東京に開いた本格南イタリアン。予約サイト経由で予約を増やしたい。",
+        "requirements": ["南イタリアの陽気な雰囲気", "メニューカテゴリ別表示（前菜・パスタ・ピザ・デザート）", "予約フォーム（人数・日時・連絡先）", "Googleマップ埋め込み"],
+        "personality": "陽気、家族的、料理への愛情が深い",
+        "mustAvoid": ["北イタリアの洗練すぎる雰囲気", "高級すぎる印象", "冷たい色使い"],
+        "successMetric": "Web経由予約を月50件以上獲得",
+        "directionNotes": "故郷ナポリの太陽と、うちの店の温かさを伝えたい。写真は手書き感のある雰囲気で。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: フォーム設計", "duration": "40分", "description": "予約フォームの必須項目（名前・日時・人数・電話・備考）を設計。バリデーション方針も決める。", "deliverable": "フォーム設計書"},
+          {"title": "Step 2: HTML構造", "duration": "90分", "description": "ヒーロー→About→メニュー4カテゴリ→予約フォーム→アクセスの順でマークアップ。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: 暖色配色＋タイポ", "duration": "90分", "description": "トマトレッド・オリーブグリーンの配色、Italiana / Cormorant Garamond の読み込み。", "deliverable": "配色完成"},
+          {"title": "Step 4: フォーム＋レイアウト", "duration": "90分", "description": "フォームスタイリング、メニュー2カラムGrid、アクセス情報の構造化。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "フォームの1カラム化、メニューの1カラム化。CTA・ホバーの磨き込み。", "deliverable": "完成版"}
+        ],
+        "checklist": [
+          "予約フォームが正しくマークアップされている",
+          "フォームにrequired属性が設定されている",
+          "メニューが4カテゴリに分かれている",
+          "地図プレースホルダーが表示されている",
+          "ヒーローCTAから予約セクションにスクロールする",
+          "PCで崩れない",
+          "スマホでフォームが使いやすい",
+          "暖色系の配色がイタリアンの雰囲気を出している",
+          "クライアントの『陽気な南イタリア』要望に応えている"
+        ],
+        "submission": {
+          "method": "Discord #提出-food チャンネルに以下を投稿",
+          "format": ["デプロイURL", "GitHubリポジトリURL", "実装で工夫した点を3つ", "クライアントへの提案メッセージ案"]
+        }
+      }
     },
     {
       "id": "F04",
@@ -128,7 +206,46 @@
       "techStack": ["HTML", "CSS"],
       "freelanceValue": "ラーメン店・和食店のサイト制作。相場：80,000〜180,000円",
       "demoUrl": "/demo/F04-men-ya-raijin/",
-      "thumbnail": "/thumbnails/F04.jpg"
+      "thumbnail": "/thumbnails/F04.jpg",
+      "client": {
+        "companyName": "麺屋 雷神",
+        "industry": "ラーメン店",
+        "contactPerson": "雷神 拳一",
+        "contactRole": "店主",
+        "projectType": "新規制作",
+        "budget": 150000,
+        "deadline": "3週間",
+        "background": "博多発の二郎系ラーメン店。東京進出に合わせてWebサイト新規制作。圧倒的な世界観で『行ってみたい』と思わせたい。",
+        "requirements": ["店の力強さが一発で伝わるトップ", "メニュー一覧、店舗情報、こだわりストーリー", "縦書きで日本らしさを表現"],
+        "personality": "武骨、職人気質、ラーメンへの情熱が異常",
+        "mustAvoid": ["可愛い印象", "明るいパステル", "オシャレすぎる印象"],
+        "successMetric": "オープン1ヶ月で行列ができる店にする",
+        "directionNotes": "縦書きの『麺』の一文字を巨大に出したい。雷光が走るような視覚効果も検討してほしい。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 和モダン設計", "duration": "40分", "description": "漆黒×雷光黄の配色、Yuji Syuku フォント、縦書きレイアウトの配置を計画。", "deliverable": "配色・レイアウトメモ"},
+          {"title": "Step 2: HTML構造", "duration": "60分", "description": "ヒーロー（巨大漢字＋縦書き）→こだわり→品書き→店舗情報→フッター。", "deliverable": "プレーンなHTML"},
+          {"title": "Step 3: 漆黒配色＋巨大タイポ", "duration": "90分", "description": "CSS変数、writing-mode: vertical-rl、巨大漢字の配置、text-shadowグロー。", "deliverable": "ビジュアルベース"},
+          {"title": "Step 4: メニュー＋こだわり", "duration": "90分", "description": "看板メニューフィーチャード、漢数字ナンバリング、3カラムGrid、トッピング表。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "縦書きのスマホ対応、Gridの1カラム化。太罫線とカラーの微調整。", "deliverable": "完成版"}
+        ],
+        "checklist": [
+          "writing-mode: vertical-rl が適用されている",
+          "巨大な漢字が装飾的に配置されている",
+          "4px太罫線でセクションが区切られている",
+          "漢数字ナンバリング（壱・弐・参）が使われている",
+          "看板メニューがフィーチャード表示されている",
+          "PCで崩れない",
+          "スマホ（375px幅）で崩れない",
+          "text-shadowでグロー効果が出ている",
+          "クライアントの『力強さ × 縦書き』要望に応えている"
+        ],
+        "submission": {
+          "method": "Discord #提出-food チャンネルに以下を投稿",
+          "format": ["デプロイURL", "GitHubリポジトリURL", "実装で工夫した点を3つ", "クライアントへの提案メッセージ案"]
+        }
+      }
     },
     {
       "id": "F05",
@@ -143,7 +260,47 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "おしゃれなパン屋・スイーツ店サイト。相場：150,000〜300,000円",
       "demoUrl": "/demo/F05-boulangerie-lune/",
-      "thumbnail": "/thumbnails/F05.jpg"
+      "thumbnail": "/thumbnails/F05.jpg",
+      "client": {
+        "companyName": "Boulangerie Lune",
+        "industry": "ベーカリー",
+        "contactPerson": "藤田 美月",
+        "contactRole": "オーナーパティシエ",
+        "projectType": "リニューアル",
+        "budget": 350000,
+        "deadline": "2ヶ月",
+        "background": "パリで5年修行したパティシエが開いた個人ブーランジェリー。既存サイトが古く、ブランドの世界観が伝わっていない。予約販売やイートインの認知を上げたい。",
+        "requirements": ["パリの夜の月明かりのような幻想的なデザイン", "商品ラインナップの魅力的な見せ方", "Swiper.jsによるスライダー", "スクロールアニメーション", "予約販売の案内"],
+        "personality": "美意識が高い、フランス文化への憧れ、繊細",
+        "mustAvoid": ["量販店感", "賑やかすぎる装飾", "明るいオレンジ・黄色"],
+        "successMetric": "予約販売を月100件以上、Instagram経由の認知拡大",
+        "directionNotes": "月の光と、こねた小麦粉の手触り、両方を感じさせたい。色使いは抑えめでも、写真の質感で勝負したい。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: エディトリアル設計", "duration": "60分", "description": "月白×深紺×銅色の配色、複数のセリフ体の使い分け、Swiperの仕様を計画。", "deliverable": "デザイン設計書"},
+          {"title": "Step 2: HTML＋Swiper", "duration": "90分", "description": "ヒーロースライダー→イントロ→商品Grid→ストーリー→アクセスの構造。Swiper CDN読み込み。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: エディトリアルCSS", "duration": "120分", "description": "Cormorant Garamond / Fraunces / Outfit の読み込み。商品GridのフィーチャードSpan。月白配色。", "deliverable": "ビジュアルベース"},
+          {"title": "Step 4: Swiper＋アニメ", "duration": "90分", "description": "Swiper初期化（fade、autoplay、pagination）。Intersection Observerでfade-inアニメーション。", "deliverable": "インタラクション完成"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "90分", "description": "3カラム→2カラム→1カラム切り替え。loading=lazy確認。prefers-reduced-motion対応。", "deliverable": "完成版"}
+        ],
+        "checklist": [
+          "Swiperヒーローが自動スライドしている",
+          "fade効果でスライドが切り替わる",
+          "paginationドットが表示されクリック可能",
+          "商品グリッドでフィーチャードが大きく表示される",
+          "Intersection Observerのfade-inが動作する",
+          "loading=lazyが画像に設定されている",
+          "prefers-reduced-motionでアニメが無効化される",
+          "PCで崩れない",
+          "スマホ（375px幅）で崩れない",
+          "クライアントの『月夜 × エディトリアル』要望に応えている"
+        ],
+        "submission": {
+          "method": "Discord #提出-food チャンネルに以下を投稿",
+          "format": ["デプロイURL", "GitHubリポジトリURL", "実装で工夫した点を3つ", "クライアントへの提案メッセージ案"]
+        }
+      }
     },
     {
       "id": "C01",
@@ -158,7 +315,33 @@
       "techStack": ["HTML", "CSS"],
       "freelanceValue": "中小Web制作会社・スタートアップのLP。相場：80,000〜150,000円",
       "demoUrl": "/demo/C01-bennet-tech/",
-      "thumbnail": "/thumbnails/C01.jpg"
+      "thumbnail": "/thumbnails/C01.jpg",
+      "client": {
+        "companyName": "Bennet Tech株式会社",
+        "industry": "Web制作・DX支援",
+        "contactPerson": "佐藤 拓也",
+        "contactRole": "代表取締役",
+        "projectType": "新規制作",
+        "budget": 120000,
+        "deadline": "2週間",
+        "background": "創業4年目のWeb制作スタジオ。これまで口コミで仕事を獲得してきたが、コーポレートサイトがなく信用面で不利。採用強化も見据えてサイトを作りたい。",
+        "requirements": ["サービス内容が一目で分かる構成", "実績を見せるポートフォリオセクション", "お問い合わせ導線が明確"],
+        "personality": "テック志向、最新トレンドに敏感、デザインにこだわる",
+        "mustAvoid": ["古臭いコーポレート感", "テンプレ感", "過度な装飾"],
+        "successMetric": "サイト経由で月2件以上の新規問い合わせ",
+        "directionNotes": "VercelやStripeのサイトみたいな、黒基調でシャープな雰囲気にしたい。テック企業として信頼される見た目が必要。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 構成設計", "duration": "30分", "description": "SaaS系サイトを参考に、セクション構成とカラーパレットを計画。", "deliverable": "構成メモ"},
+          {"title": "Step 2: HTML骨組み", "duration": "60分", "description": "ヒーロー→サービス→実績→About→コンタクト→フッターの順でマークアップ。", "deliverable": "プレーンなHTML"},
+          {"title": "Step 3: ダーク配色＋タイポ", "duration": "90分", "description": "黒背景に電気青アクセント。Bricolage Grotesqueの巨大見出し。", "deliverable": "ビジュアルベース"},
+          {"title": "Step 4: カード＋グリッド", "duration": "120分", "description": "サービスカード（borderのみ）、実績Grid（span活用）、統計数字。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "2カラム→1カラム切り替え。CTAホバー。", "deliverable": "完成版"}
+        ],
+        "checklist": ["サービスカードがborder-onlyで表示されている", "実績グリッドでspan 2のワイドカードがある", "統計数字が強調表示されている", "CTA（お問い合わせ）が目立つ", "PCで崩れない", "スマホで崩れない", "ダーク配色のコントラストが十分", "クライアントの『SaaS的ミニマル』要望に応えている"],
+        "submission": {"method": "Discord #提出-corporate チャンネルに以下を投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "C02",
@@ -173,7 +356,33 @@
       "techStack": ["HTML", "CSS"],
       "freelanceValue": "地域工務店のサイトリニューアル。相場：100,000〜250,000円",
       "demoUrl": "/demo/C02-takumi-koumuten/",
-      "thumbnail": "/thumbnails/C02.jpg"
+      "thumbnail": "/thumbnails/C02.jpg",
+      "client": {
+        "companyName": "匠工務店",
+        "industry": "建設・リフォーム",
+        "contactPerson": "田村 匠",
+        "contactRole": "代表",
+        "projectType": "リニューアル",
+        "budget": 180000,
+        "deadline": "1ヶ月",
+        "background": "親子3代続く地域密着の工務店。現サイトが10年前のまま。施工事例を見せて新規顧客を獲得したい。",
+        "requirements": ["施工事例ギャラリーが充実している", "職人の技術力が伝わるデザイン", "信頼感のある和の雰囲気"],
+        "personality": "実直、仕事に誇りを持つ、言葉より行動で示すタイプ",
+        "mustAvoid": ["チープな印象", "派手すぎるデザイン", "洋風すぎる雰囲気"],
+        "successMetric": "施工事例ページからの問い合わせ月5件以上",
+        "directionNotes": "うちは木の温もりを大事にしてる。サイトにもその質感を出してほしい。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 和の設計", "duration": "30分", "description": "檜色・藍色の和風配色と明朝体の組み合わせを計画。", "deliverable": "カラー・フォントメモ"},
+          {"title": "Step 2: HTML骨組み", "duration": "60分", "description": "ヒーロー→About→施工事例→サービス→会社概要→フッター。", "deliverable": "プレーンHTML"},
+          {"title": "Step 3: 和風配色＋タイポ", "duration": "90分", "description": "Shippori Mincho見出し、Zen Kaku Gothic New本文。太罫線の和テイスト。", "deliverable": "配色完成"},
+          {"title": "Step 4: ギャラリー＋カード", "duration": "120分", "description": "施工事例のGridギャラリー、サービスカード、会社概要dl/dt/dd。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "ギャラリーの列数調整、ホバーエフェクト。", "deliverable": "完成版"}
+        ],
+        "checklist": ["施工事例がGridで並んでいる", "ホバーでオーバーレイが表示される", "dl/dt/ddで会社情報が構造化されている", "和風の配色が表現されている", "太い罫線で区切りがある", "PCで崩れない", "スマホで崩れない", "クライアントの『木の温もり』要望に応えている"],
+        "submission": {"method": "Discord #提出-corporate チャンネルに以下を投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "C03",
@@ -188,7 +397,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "税理士・弁護士・社労士事務所サイト。相場：150,000〜300,000円",
       "demoUrl": "/demo/C03-yamada-tax/",
-      "thumbnail": "/thumbnails/C03.jpg"
+      "thumbnail": "/thumbnails/C03.jpg",
+      "client": {
+        "companyName": "山田税理士事務所",
+        "industry": "税理士・士業",
+        "contactPerson": "山田 健太郎",
+        "contactRole": "代表税理士",
+        "projectType": "新規制作",
+        "budget": 250000,
+        "deadline": "1ヶ月",
+        "background": "開業25年の税理士事務所。顧問先500社超だが、Webからの新規相談が少ない。料金体系の透明性とFAQで不安を解消したい。",
+        "requirements": ["信頼感のある落ち着いたデザイン", "料金プランの明確な比較表示", "よくある質問のFAQ", "代表のプロフィール"],
+        "personality": "誠実、知的、数字に厳密、クライアントファースト",
+        "mustAvoid": ["カジュアルすぎるトーン", "派手なアニメーション", "若者向けの軽い印象"],
+        "successMetric": "Web経由の新規相談を月10件以上に増やす",
+        "directionNotes": "丸の内の会計事務所のような品格が欲しい。紺と金で信頼感を。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: FAQと料金設計", "duration": "40分", "description": "FAQ5項目と3プランの料金表の内容・構造を設計。", "deliverable": "コンテンツ設計書"},
+          {"title": "Step 2: HTML構造", "duration": "90分", "description": "ヒーロー→About→サービス→FAQ→料金表→アクセス→フッター。details/summaryのFAQ。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: 紺金配色＋エディトリアル", "duration": "90分", "description": "IBM Plex Serif見出し、紺×金の信頼配色。薄いborderで上品に。", "deliverable": "ビジュアルベース"},
+          {"title": "Step 4: FAQ＋料金表", "duration": "90分", "description": "details/summaryスタイリング、3プラン比較テーブル、おすすめプラン強調。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "料金表のスマホ対応、FAQの開閉アニメーション。", "deliverable": "完成版"}
+        ],
+        "checklist": ["FAQがdetails/summaryで実装されている", "開閉インジケータ（+/-）が表示される", "料金プラン3種が比較しやすい", "おすすめプランが強調されている", "代表プロフィールに写真と経歴がある", "紺×金の配色で信頼感がある", "PCで崩れない", "スマホで崩れない", "クライアントの『品格と透明性』要望に応えている"],
+        "submission": {"method": "Discord #提出-corporate チャンネルに以下を投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "C04",
@@ -203,7 +438,33 @@
       "techStack": ["HTML", "CSS"],
       "freelanceValue": "クリニック・歯科医院のサイト制作。相場：150,000〜350,000円",
       "demoUrl": "/demo/C04-aoyama-clinic/",
-      "thumbnail": "/thumbnails/C04.jpg"
+      "thumbnail": "/thumbnails/C04.jpg",
+      "client": {
+        "companyName": "Aoyama Clinic",
+        "industry": "医療・クリニック",
+        "contactPerson": "青山 悠介",
+        "contactRole": "院長",
+        "projectType": "リニューアル",
+        "budget": 280000,
+        "deadline": "1ヶ月",
+        "background": "青山の内科・皮膚科クリニック。既存サイトが古く、診療時間の確認で電話が殺到している。Web上で情報完結させたい。",
+        "requirements": ["診療時間テーブルが一目で分かる", "医師紹介で安心感を演出", "ネット予約への導線", "清潔感のあるデザイン"],
+        "personality": "穏やか、患者目線、医療の質にこだわる",
+        "mustAvoid": ["派手な色使い", "圧迫感のあるデザイン", "情報過多"],
+        "successMetric": "電話問い合わせを30%削減し、Web予約を月100件以上に",
+        "directionNotes": "患者さんが不安にならない、優しい印象のサイトにしたい。余白を多めに。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 診療時間テーブル設計", "duration": "40分", "description": "曜日×時間帯のテーブル構造と○/×/△のマークシステムを設計。", "deliverable": "テーブル設計図"},
+          {"title": "Step 2: HTML構造", "duration": "90分", "description": "ヒーロー→About→診療科目→診療時間→医師紹介→アクセス→フッター。tableタグ。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: 清潔配色＋タイポ", "duration": "90分", "description": "白×薄水色×深緑の配色。Cormorant Garamond見出し。rounded-fullのCTA。", "deliverable": "ビジュアルベース"},
+          {"title": "Step 4: テーブル＋プロフィール", "duration": "120分", "description": "診療時間テーブルの交互色と状態マーク。円形写真の医師カード。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "テーブルの横スクロール対応。CTAの配置調整。", "deliverable": "完成版"}
+        ],
+        "checklist": ["診療時間テーブルが正しく表示される", "○/×/△のマークが色分けされている", "テーブルの交互色が適用されている", "医師の写真が円形で表示される", "予約CTAが目立つ位置にある", "清潔感のある配色", "PCで崩れない", "スマホでテーブルが見やすい", "クライアントの『優しさ×清潔感』要望に応えている"],
+        "submission": {"method": "Discord #提出-corporate チャンネルに以下を投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "C05",
@@ -218,7 +479,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "地域不動産会社サイト・物件紹介LP。相場：200,000〜400,000円",
       "demoUrl": "/demo/C05-sakura-realty/",
-      "thumbnail": "/thumbnails/C05.jpg"
+      "thumbnail": "/thumbnails/C05.jpg",
+      "client": {
+        "companyName": "Sakura不動産株式会社",
+        "industry": "不動産",
+        "contactPerson": "桜井 真司",
+        "contactRole": "営業部長",
+        "projectType": "新規制作",
+        "budget": 400000,
+        "deadline": "2ヶ月",
+        "background": "世田谷・目黒エリアの高級住宅専門不動産。ポータルサイト依存から脱却し、自社サイトで集客したい。物件の魅力を写真で伝えたい。",
+        "requirements": ["物件カードが写真メインで魅力的に見える", "エリア・価格・間取りで検索できるフィルタUI", "おすすめ物件のフィーチャード表示", "高級感のあるエレガントなデザイン"],
+        "personality": "営業力が高い、見た目の印象を重視、顧客志向",
+        "mustAvoid": ["チープな不動産ポータル感", "情報詰め込み", "安っぽいアイコン"],
+        "successMetric": "自社サイト経由の内見予約を月20件以上",
+        "directionNotes": "三井不動産のサイトのような上品さが理想。物件写真が映えるデザインで。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 物件カード設計", "duration": "60分", "description": "物件カードの情報設計（写真・価格・面積・間取り・所在地）とフィルタUIの仕様策定。", "deliverable": "カード・フィルタ設計書"},
+          {"title": "Step 2: HTML構造", "duration": "120分", "description": "ヒーロー→おすすめ物件→検索フィルタ→物件一覧→会社概要→アクセス→フッター。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: エレガント配色", "duration": "90分", "description": "薄紅×ゴールドのエレガント配色。Tenor Sans見出し。物件カードのレイアウト。", "deliverable": "ビジュアルベース"},
+          {"title": "Step 4: フィルタUI＋グリッド", "duration": "120分", "description": "検索フィルタ（select×3 + ボタン）、物件カードGrid、価格の強調表示。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: JS＋レスポンシブ", "duration": "90分", "description": "フィルタパネルの表示切り替え、タブUI。Grid列数の調整。", "deliverable": "完成版"}
+        ],
+        "checklist": ["物件カードに写真・価格・面積・間取りが表示される", "バッジ（新着/おすすめ）が表示される", "検索フィルタのselect UIがスタイリングされている", "おすすめ物件が大きく表示される", "価格がゴールドで強調されている", "PCで崩れない", "スマホで崩れない", "クライアントの『高級感×写真メイン』要望に応えている"],
+        "submission": {"method": "Discord #提出-corporate チャンネルに以下を投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "C06",
@@ -233,7 +520,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "中堅製造業・BtoB企業サイト。相場：300,000〜600,000円",
       "demoUrl": "/demo/C06-monozukuri-corp/",
-      "thumbnail": "/thumbnails/C06.jpg"
+      "thumbnail": "/thumbnails/C06.jpg",
+      "client": {
+        "companyName": "株式会社モノづくり",
+        "industry": "製造業（精密機器）",
+        "contactPerson": "工藤 正明",
+        "contactRole": "広報部長",
+        "projectType": "リニューアル",
+        "budget": 600000,
+        "deadline": "3ヶ月",
+        "background": "創業1968年の精密機器メーカー。グローバル展開を加速するにあたり、英語対応のコーポレートサイトが必要。IR情報と採用ページも強化したい。",
+        "requirements": ["多階層メガメニューで全コンテンツにアクセス可能", "企業沿革をタイムラインで表示", "IR情報セクション", "採用ページ", "英語切替UI（プレースホルダー）"],
+        "personality": "堅実、品質至上主義、グローバル志向、長期視点",
+        "mustAvoid": ["スタートアップ感", "カジュアルすぎるトーン", "軽い印象"],
+        "successMetric": "海外取引先からの問い合わせ増加と、新卒採用応募数20%増",
+        "directionNotes": "BMWやBoschのような、ドイツ的なインダストリアルデザインが理想。精密さと信頼感を。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: メガメニュー設計", "duration": "60分", "description": "5つのトップレベルカテゴリとサブメニュー構造を設計。CSSのみでの実装方針を策定。", "deliverable": "メニュー構造図"},
+          {"title": "Step 2: HTML構造", "duration": "120分", "description": "メガメニュー→ヒーロー→About（キーナンバー）→事業内容→沿革→IR→採用→アクセス→メガフッター。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: インダストリアルCSS", "duration": "150分", "description": "鋼鉄グレー配色、DM Serif Display見出し、グリッド線背景。メガメニューの:hover実装。", "deliverable": "ビジュアルベース"},
+          {"title": "Step 4: タイムライン＋JS", "duration": "120分", "description": "縦タイムライン（左右交互）、モバイルハンバーガー、言語切替ボタン。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "90分", "description": "メガメニューのモバイル変換、タイムラインの1カラム化、キーナンバーの調整。", "deliverable": "完成版"}
+        ],
+        "checklist": ["メガメニューがホバーで展開する", "サブメニューが多カラムで表示される", "モバイルでハンバーガーに切り替わる", "企業沿革タイムラインが左右交互に配置", "キーナンバー（創業/売上/社員/拠点）が大きく表示", "IR情報リンクがある", "採用セクションがある", "JP/EN切替ボタンがある", "PCで崩れない", "スマホで崩れない", "クライアントの『インダストリアル × グローバル』要望に応えている"],
+        "submission": {"method": "Discord #提出-corporate チャンネルに以下を投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "E01",
@@ -248,7 +561,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "ShopifyテーマカスタマイズやECサイト構築。相場：100,000〜200,000円",
       "demoUrl": "/demo/E01-tote-and-co/",
-      "thumbnail": "/thumbnails/E01.jpg"
+      "thumbnail": "/thumbnails/E01.jpg",
+      "client": {
+        "companyName": "TOTE & CO",
+        "industry": "アパレルEC",
+        "contactPerson": "鈴木 麻衣",
+        "contactRole": "ブランドディレクター",
+        "projectType": "新規制作",
+        "budget": 150000,
+        "deadline": "2週間",
+        "background": "東京発のミニマルアパレルブランド。Shopify既存だが商品ページのデザインが弱い。ルックブック風の世界観で購買意欲を高めたい。",
+        "requirements": ["商品写真のギャラリー（メイン＋サムネ切替）", "サイズ・カラー選択UI", "カート追加ボタンの目立つ配置"],
+        "personality": "ミニマル志向、余白とタイポグラフィにこだわる、雑誌の世界観が好き",
+        "mustAvoid": ["賑やかすぎる装飾", "安売り感", "ポップな配色"],
+        "successMetric": "商品ページのカート追加率を現状の3%から5%に上げる",
+        "directionNotes": "Acne StudiosやTheoryの商品ページのように、写真で語るシンプルなページにしたい。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 商品ページ設計", "duration": "30分", "description": "商品ギャラリーの構造（メイン画像＋サムネ4枚）とサイズ選択UIを設計。", "deliverable": "UI設計メモ"},
+          {"title": "Step 2: HTML構造", "duration": "60分", "description": "商品セクション（画像＋情報の2カラム）、関連商品グリッドをマークアップ。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: ミニマルCSS", "duration": "120分", "description": "白基調の配色、Italianaの見出し。ギャラリー、サイズボタン、CTAのスタイリング。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: JavaScript", "duration": "90分", "description": "サムネクリックでメイン画像切替、サイズ・カラーのactive切替。", "deliverable": "インタラクション完成"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "2カラム→1カラム切替。モバイルでのCTA配置最適化。", "deliverable": "完成版"}
+        ],
+        "checklist": ["サムネクリックでメイン画像が切り替わる", "サイズボタンのactive状態が表示される", "カラースウォッチが選択可能", "カート追加CTAが目立つ", "関連商品が3列で表示される", "PCで崩れない", "スマホで崩れない", "ミニマルな世界観が維持されている"],
+        "submission": {"method": "Discord #提出-ec チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "E02",
@@ -263,7 +602,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "食品・飲料系ECサイトのフロント。相場：150,000〜300,000円",
       "demoUrl": "/demo/E02-forest-tea/",
-      "thumbnail": "/thumbnails/E02.jpg"
+      "thumbnail": "/thumbnails/E02.jpg",
+      "client": {
+        "companyName": "Forest Tea株式会社",
+        "industry": "日本茶EC",
+        "contactPerson": "林 清志",
+        "contactRole": "代表取締役",
+        "projectType": "リニューアル",
+        "budget": 250000,
+        "deadline": "1ヶ月",
+        "background": "静岡の茶農家が直営するお茶の通販サイト。既存サイトが古く、お茶の魅力が伝わっていない。高級茶のブランディングを強化したい。",
+        "requirements": ["茶葉の種類別にカテゴリ分け表示", "おすすめ商品のフィーチャード表示", "和の静謐な世界観", "メルマガ登録フォーム"],
+        "personality": "茶道の心得がある、品質至上主義、日本文化への深い敬意",
+        "mustAvoid": ["安売り感", "派手な装飾", "洋風すぎるデザイン"],
+        "successMetric": "月間EC売上を現状の2倍に",
+        "directionNotes": "お茶を飲む静かな時間を、サイトからも感じてもらいたい。抹茶の深い緑と生成りで。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 商品グリッド設計", "duration": "40分", "description": "6商品のカード構造とカテゴリタブの切替仕様を設計。", "deliverable": "グリッド・タブ設計書"},
+          {"title": "Step 2: HTML構造", "duration": "90分", "description": "ヒーロー→カテゴリタブ→商品グリッド→おすすめ→メルマガ→フッター。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: 和風配色＋タイポ", "duration": "90分", "description": "抹茶×生成り配色、Noto Serif JP見出し、商品カードレイアウト。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: タブ切替JS", "duration": "60分", "description": "カテゴリタブのクリックで商品のフィルタ表示（activeクラス切替）。", "deliverable": "インタラクション完成"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "グリッド列数調整、タブの横スクロール対応。", "deliverable": "完成版"}
+        ],
+        "checklist": ["商品グリッドが正しく表示される", "カテゴリタブが切り替わる", "おすすめ商品がフィーチャード表示", "メルマガフォームがある", "抹茶×生成りの配色", "PCで崩れない", "スマホで崩れない", "和の静謐さが表現されている"],
+        "submission": {"method": "Discord #提出-ec チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "E03",
@@ -278,7 +643,33 @@
       "techStack": ["HTML", "CSS"],
       "freelanceValue": "インテリア・雑貨EC。相場：150,000〜350,000円",
       "demoUrl": "/demo/E03-home-living/",
-      "thumbnail": "/thumbnails/E03.jpg"
+      "thumbnail": "/thumbnails/E03.jpg",
+      "client": {
+        "companyName": "HOME LIVING株式会社",
+        "industry": "家具・インテリアEC",
+        "contactPerson": "木村 陽子",
+        "contactRole": "ECマネージャー",
+        "projectType": "新規制作",
+        "budget": 280000,
+        "deadline": "1ヶ月",
+        "background": "北欧家具を中心に扱うインテリアEC。商品ページのレビュー機能と関連商品表示を強化して、単品購入額と滞在時間を上げたい。",
+        "requirements": ["レビュー星評価の表示", "関連商品のレコメンド表示", "在庫ステータス表示", "大判写真で商品の質感を伝える"],
+        "personality": "インテリア好き、暮らしの質感にこだわる、北欧デザイン信奉",
+        "mustAvoid": ["安っぽいECサイト感", "派手なセール表示", "情報過多"],
+        "successMetric": "商品ページの滞在時間を2倍に、関連商品クリック率15%以上",
+        "directionNotes": "無印良品やActusのような、暮らしの質感が伝わるサイトが理想です。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 商品ページ設計", "duration": "40分", "description": "ギャラリー＋スペック表＋レビュー＋関連商品の構成を設計。", "deliverable": "ページ構成図"},
+          {"title": "Step 2: HTML構造", "duration": "90分", "description": "商品セクション（画像＋情報）→レビュー→関連商品→フッター。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: ナチュラル配色", "duration": "90分", "description": "オフホワイト×ウッド色。商品画像のレイアウト、スペックテーブル。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: レビュー＋関連商品", "duration": "120分", "description": "星評価のスタイリング、レビューカード、関連商品4カラムGrid。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "関連商品の列数調整。サムネ切替JS。在庫表示の色分け。", "deliverable": "完成版"}
+        ],
+        "checklist": ["星評価が正しく表示される", "レビューカードに名前・日付・コメントがある", "関連商品が4列グリッドで表示される", "在庫ステータスが色付きで表示される", "商品スペックがテーブルで構造化されている", "大判写真が美しく表示される", "PCで崩れない", "スマホで崩れない"],
+        "submission": {"method": "Discord #提出-ec チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "E04",
@@ -293,7 +684,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "D2Cブランド・健康食品LP。相場：200,000〜500,000円",
       "demoUrl": "/demo/E04-glow-serum/",
-      "thumbnail": "/thumbnails/E04.jpg"
+      "thumbnail": "/thumbnails/E04.jpg",
+      "client": {
+        "companyName": "GLOW Cosmetics株式会社",
+        "industry": "化粧品D2C",
+        "contactPerson": "渡辺 美咲",
+        "contactRole": "マーケティング部長",
+        "projectType": "新規制作（LP）",
+        "budget": 400000,
+        "deadline": "3週間",
+        "background": "新発売の美容液「GLOWセラム」の単品LPを制作。Instagram広告からの流入をCVRに変換したい。D2Cブランドとして高いCVRが必須。",
+        "requirements": ["追従CTAボタン（常に購入導線が見える）", "ビフォーアフター比較", "ユーザーレビュー（社会的証明）", "FAQ", "キャンペーン価格の強調"],
+        "personality": "データドリブン、CVR至上主義、韓国コスメのトレンドに敏感",
+        "mustAvoid": ["ブランド感の薄い安売りLP", "テキスト過多", "おばさんぽいデザイン"],
+        "successMetric": "LP経由のCVR 5%以上、初月売上1000万円",
+        "directionNotes": "Glossierやrom&ndのような、ピンク×白のフェミニンだけど媚びないデザインで。追従CTAは絶対に欲しい。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: LP構成設計", "duration": "60分", "description": "縦長LPの6セクション構成を設計。ヒーロー→悩み→解決→使い方→レビュー→価格のCVR最適化フロー。", "deliverable": "LP構成図"},
+          {"title": "Step 2: HTML構造", "duration": "120分", "description": "全セクション＋追従CTAバー＋FAQ（details/summary）のマークアップ。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: フェミニンCSS", "duration": "120分", "description": "薄桃×ローズゴールド配色、Fraunces見出し。ビフォーアフター、レビュー星評価。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: 追従CTA + JS", "duration": "90分", "description": "固定ボトムCTA（スクロール位置で表示/非表示）。スムーズスクロール。", "deliverable": "インタラクション完成"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "90分", "description": "ビフォーアフターの1カラム化、追従CTAのモバイル最適化。FAQ開閉。", "deliverable": "完成版"}
+        ],
+        "checklist": ["追従CTAがスクロール時に表示される", "ヒーロー表示中は追従CTAが非表示", "ビフォーアフターが並列で表示される", "レビュー星評価が金色で表示される", "FAQがdetails/summaryで開閉する", "キャンペーン価格が通常価格の取消線付きで強調", "PCで崩れない", "スマホで追従CTAが使いやすい", "CVR最適化の導線が明確"],
+        "submission": {"method": "Discord #提出-ec チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "E05",
@@ -308,7 +725,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "サブスクD2Cブランド。相場：250,000〜500,000円",
       "demoUrl": "/demo/E05-craft-beer-box/",
-      "thumbnail": "/thumbnails/E05.jpg"
+      "thumbnail": "/thumbnails/E05.jpg",
+      "client": {
+        "companyName": "Craft Beer Box株式会社",
+        "industry": "クラフトビールサブスク",
+        "contactPerson": "中田 健太",
+        "contactRole": "CEO",
+        "projectType": "新規制作",
+        "budget": 450000,
+        "deadline": "2ヶ月",
+        "background": "世界中のクラフトビールを毎月届けるサブスクサービス。ローンチに合わせて、プラン比較と申込導線が明確なLPが必要。",
+        "requirements": ["3プランの明確な比較表示", "サブスク申込フロー（How It Works）", "今月のビール紹介", "信頼性指標（登録者数、満足度）", "解約ポリシーの明示"],
+        "personality": "ビール愛が強い、アメリカンカルチャー好き、マーケティング感度高い",
+        "mustAvoid": ["堅すぎる企業サイト感", "日本的な控えめデザイン", "上品すぎるトーン"],
+        "successMetric": "ローンチ3ヶ月で有料会員1000名獲得",
+        "directionNotes": "BrewDogみたいな、太いフォントとレトロなアメリカン感で攻めたい。ビールの楽しさが伝わるデザインで。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: サブスクUI設計", "duration": "60分", "description": "3プラン比較カードの情報設計、How It Worksの3ステップ、信頼指標の配置を計画。", "deliverable": "UI設計書"},
+          {"title": "Step 2: HTML構造", "duration": "120分", "description": "ヒーロー→How It Works→プラン比較→今月のビール→信頼指標→FAQ→解約→CTA→フッター。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: レトロCSS", "duration": "120分", "description": "濃褐×ホップグリーン配色、Big Shoulders Display極太見出し。太罫線、プランカード。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: JS機能", "duration": "90分", "description": "プラン選択インタラクション、FAQアコーディオン、カウンターアニメーション。", "deliverable": "インタラクション完成"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "90分", "description": "プランカードの1カラム化、モバイルハンバーガー、進捗バー調整。", "deliverable": "完成版"}
+        ],
+        "checklist": ["3プランが比較しやすく並んでいる", "おすすめプランが強調されている", "How It Worksの3ステップが分かりやすい", "今月のビールカードに銘柄情報がある", "カウンターが数値をアニメーション表示", "プログレスバーが動く", "FAQが開閉する", "解約ポリシーが明示されている", "PCで崩れない", "スマホで崩れない"],
+        "submission": {"method": "Discord #提出-ec チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "M01",
@@ -323,7 +766,33 @@
       "techStack": ["HTML", "CSS"],
       "freelanceValue": "個人ブログ・WordPressテーマ制作の入口。相場：50,000〜120,000円",
       "demoUrl": "/demo/M01-daily-note/",
-      "thumbnail": "/thumbnails/M01.jpg"
+      "thumbnail": "/thumbnails/M01.jpg",
+      "client": {
+        "companyName": "個人（佐々木 翔太）",
+        "industry": "フリーランスライター",
+        "contactPerson": "佐々木 翔太",
+        "contactRole": "本人",
+        "projectType": "新規制作",
+        "budget": 80000,
+        "deadline": "2週間",
+        "background": "本の感想や日々の暮らしを発信する個人ブログを作りたい。noteやはてなブログでは物足りず、自分だけのデザインで書きたい。",
+        "requirements": ["記事一覧とサイドバーの2カラム構成", "カテゴリとタグで整理できる", "読了時間の表示", "品のあるシンプルなデザイン"],
+        "personality": "内省的、読書家、文章にこだわりがある",
+        "mustAvoid": ["派手な装飾", "広告だらけの印象", "テンプレ感"],
+        "successMetric": "月間PV3000以上、noteからの読者移行",
+        "directionNotes": "The New Yorkerのような、文章が映える品のあるデザインがいい。余白多めで。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 2カラム設計", "duration": "30分", "description": "記事エリアとサイドバーの幅比率、サイドバーの固定挙動を設計。", "deliverable": "レイアウト設計メモ"},
+          {"title": "Step 2: HTML骨組み", "duration": "60分", "description": "ヘッダー→メインコンテンツ（記事一覧+サイドバー）→フッター。article/aside の使い分け。", "deliverable": "プレーンHTML"},
+          {"title": "Step 3: タイポ＋配色", "duration": "90分", "description": "Spectral見出し、Work Sans本文。オフホワイト背景に深緑アクセント。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: カード＋サイドバー", "duration": "90分", "description": "記事カード（画像＋テキスト横並び）、サイドバー（プロフィール・カテゴリ・タグ）。sticky。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ", "duration": "60分", "description": "768pxで1カラム化。カード縦並びに変更。", "deliverable": "完成版"}
+        ],
+        "checklist": ["2カラムレイアウトが機能している", "サイドバーがstickyで追従する", "記事カードに画像・タイトル・抜粋・読了時間がある", "カテゴリに投稿数が表示される", "タグがインラインで並ぶ", "PCで崩れない", "スマホで1カラムに切り替わる", "品のある書体と余白が維持されている"],
+        "submission": {"method": "Discord #提出-media チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "M02",
@@ -338,7 +807,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "個人メディア・アフィリエイトサイト。相場：100,000〜200,000円",
       "demoUrl": "/demo/M02-trip-log/",
-      "thumbnail": "/thumbnails/M02.jpg"
+      "thumbnail": "/thumbnails/M02.jpg",
+      "client": {
+        "companyName": "個人（高橋 遥）",
+        "industry": "旅行ブロガー・ライター",
+        "contactPerson": "高橋 遥",
+        "contactRole": "本人",
+        "projectType": "新規制作",
+        "budget": 150000,
+        "deadline": "3週間",
+        "background": "ヨーロッパ一人旅を記録する旅行ブログ。フィルム写真と紀行文で、読者に旅の空気感を届けたい。アフィリエイト収益化も視野に入れている。",
+        "requirements": ["記事詳細ページ（目次・本文・写真・引用）", "目次の自動生成と固定表示", "SNSシェアボタン", "関連記事の表示"],
+        "personality": "冒険家、文学好き、写真にこだわる",
+        "mustAvoid": ["旅行サイトの量産テンプレ感", "派手なバナー広告感", "軽いノリ"],
+        "successMetric": "月間PV1万、アフィリエイト月収5万円",
+        "directionNotes": "Cereal MagazineやKinfolkのような、紀行文学の品格がある世界観にしたい。フィルム写真の質感を活かして。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 記事構造設計", "duration": "40分", "description": "目次・本文・写真・引用・シェアの配置を設計。h2のid属性設計。", "deliverable": "記事構造図"},
+          {"title": "Step 2: HTML構造", "duration": "90分", "description": "ヒーロー→目次→本文（4セクション＋写真＋引用）→シェア→関連記事。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: エディトリアルCSS", "duration": "90分", "description": "Bodoni Moda見出し、生成り背景。max-width 720px中央配置。引用ブロック。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: 目次JS", "duration": "60分", "description": "IntersectionObserverで目次のアクティブハイライト。スムーススクロール。", "deliverable": "インタラクション完成"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "60分", "description": "目次のモバイル配置、写真のフルブリード、関連記事の調整。", "deliverable": "完成版"}
+        ],
+        "checklist": ["目次がh2セクションにリンクしている", "スクロールで目次のアクティブ項目が切り替わる", "写真にfigcaptionがある", "引用ブロックにスタイルが効いている", "SNSシェアボタンが表示される", "関連記事が3列で表示される", "PCで崩れない", "スマホで崩れない", "紀行文学の品格が表現されている"],
+        "submission": {"method": "Discord #提出-media チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "M03",
@@ -353,7 +848,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "ニュースメディア・キュレーションサイト。相場：200,000〜400,000円",
       "demoUrl": "/demo/M03-tech-press/",
-      "thumbnail": "/thumbnails/M03.jpg"
+      "thumbnail": "/thumbnails/M03.jpg",
+      "client": {
+        "companyName": "株式会社テックプレス",
+        "industry": "ITニュースメディア",
+        "contactPerson": "中村 太一",
+        "contactRole": "編集長",
+        "projectType": "リニューアル",
+        "budget": 350000,
+        "deadline": "2ヶ月",
+        "background": "月間100万PVのITニュースメディア。既存サイトがWordPressテンプレで差別化できていない。The VergeやWiredのような先進的なデザインに刷新したい。",
+        "requirements": ["特集記事の大きなフィーチャード表示", "カテゴリ別の記事グリッド", "人気記事ランキング", "新着/人気の切替タブ", "ニュースティッカー", "メルマガ登録"],
+        "personality": "スピード重視、最新テック情報への嗅覚が鋭い、デザインにもうるさい",
+        "mustAvoid": ["古いニュースサイト感", "広告だらけの印象", "読みにくいレイアウト"],
+        "successMetric": "リニューアル後3ヶ月でPV150万達成、滞在時間20%向上",
+        "directionNotes": "The Vergeの記事一覧ページのような、情報密度が高いけど読みやすいレイアウトが理想。赤アクセントは最小限に。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: グリッド設計", "duration": "60分", "description": "フィーチャード＋カテゴリ記事＋ランキングサイドバーの多カラム配置を設計。", "deliverable": "グリッド設計図"},
+          {"title": "Step 2: HTML構造", "duration": "120分", "description": "ティッカー→フィーチャード→タブ切替→カテゴリ記事→ランキング→メルマガ→フッター。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: 新聞風CSS", "duration": "120分", "description": "PT Serif見出し、IBM Plex Sans本文。多カラムGrid。ティッカーアニメーション。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: タブ切替JS", "duration": "60分", "description": "新着/人気タブの表示切替。ハンバーガーメニュー。検索UI。", "deliverable": "インタラクション完成"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "90分", "description": "多カラム→1カラム。ランキングの配置変更。ティッカーのモバイル対応。", "deliverable": "完成版"}
+        ],
+        "checklist": ["フィーチャード記事が大きく表示される", "カテゴリ別にグリッド表示される", "ランキングTOP5が表示される", "タブで新着/人気が切り替わる", "ティッカーがアニメーションする", "メルマガフォームがある", "新聞風タイポグラフィが効いている", "PCで崩れない", "スマホで崩れない", "The Verge的な先進感がある"],
+        "submission": {"method": "Discord #提出-media チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "M04",
@@ -368,7 +889,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "レシピサイト・料理教室系メディア。相場：200,000〜400,000円",
       "demoUrl": "/demo/M04-recipe-box/",
-      "thumbnail": "/thumbnails/M04.jpg"
+      "thumbnail": "/thumbnails/M04.jpg",
+      "client": {
+        "companyName": "Recipe Box編集部",
+        "industry": "レシピメディア",
+        "contactPerson": "小林 美穂",
+        "contactRole": "編集長",
+        "projectType": "新規制作",
+        "budget": 380000,
+        "deadline": "2ヶ月",
+        "background": "料理研究家が監修するレシピメディアを新規立ち上げ。Bon AppétitやNYT Cookingのような、見た目も美しく使いやすいレシピサイトを目指す。",
+        "requirements": ["レシピカード一覧（写真・タイトル・時間・評価・お気に入り）", "カテゴリ＋調理時間のフィルタ", "お気に入り保存（localStorageで永続化）", "レシピ詳細（材料リスト＋手順）", "メルマガ登録"],
+        "personality": "料理と食文化への深い愛情、ビジュアルへのこだわり、ユーザー体験重視",
+        "mustAvoid": ["安っぽいレシピサイト感", "広告だらけの印象", "文字情報だけの味気なさ"],
+        "successMetric": "月間PV10万、お気に入り登録率15%、メルマガ登録月500件",
+        "directionNotes": "NYT Cookingのような温かみと使いやすさの両立が理想。写真が美しく、レシピを見るだけで作りたくなるサイトに。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: レシピカード設計", "duration": "60分", "description": "カード情報（写真・タイトル・時間・評価・難易度・お気に入り）の構造とフィルタUIを設計。", "deliverable": "カード・フィルタ設計書"},
+          {"title": "Step 2: HTML構造", "duration": "120分", "description": "ヒーロー→フィルタ→レシピGrid→詳細レシピ→メルマガ→フッター。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: キッチン配色CSS", "duration": "120分", "description": "Lora見出し、DM Sans本文。オフホワイト×トマトレッド×バターイエロー。カードとフィルタ。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: フィルタ＋お気に入りJS", "duration": "90分", "description": "カテゴリ/時間フィルタ切替。お気に入りハートのlocalStorage永続化。検索UI。", "deliverable": "インタラクション完成"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "90分", "description": "カードGrid列数調整、フィルタの横スクロール、レシピ詳細のモバイル対応。", "deliverable": "完成版"}
+        ],
+        "checklist": ["レシピカードに写真・タイトル・時間・評価・お気に入りがある", "カテゴリフィルタが動作する", "調理時間フィルタが動作する", "お気に入りハートがトグルする", "お気に入りがリロード後も保持される", "レシピ詳細に材料と手順がある", "星評価が表示される", "メルマガフォームがある", "PCで崩れない", "スマホで崩れない"],
+        "submission": {"method": "Discord #提出-media チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "S01",
@@ -383,7 +930,33 @@
       "techStack": ["HTML", "CSS"],
       "freelanceValue": "美容室・ネイルサロン・エステサイト。相場：80,000〜200,000円",
       "demoUrl": "/demo/S01-hair-salon-luna/",
-      "thumbnail": "/thumbnails/S01.jpg"
+      "thumbnail": "/thumbnails/S01.jpg",
+      "client": {
+        "companyName": "hair salon LUNA",
+        "industry": "美容室",
+        "contactPerson": "月岡 凛",
+        "contactRole": "オーナースタイリスト",
+        "projectType": "新規制作",
+        "budget": 150000,
+        "deadline": "3週間",
+        "background": "表参道に開業2年目の美容室。InstagramのDMで予約を受けているが、サイトがなく信頼感に欠ける。月の光のような上品な世界観で差別化したい。",
+        "requirements": ["スタイリスト紹介（3名分）", "メニュー・料金表", "スタイルギャラリー", "電話予約導線"],
+        "personality": "美意識が高い、静かな自信、トレンドに敏感",
+        "mustAvoid": ["安売りサロン感", "ごちゃごちゃした装飾", "ピンクピンクした可愛すぎるデザイン"],
+        "successMetric": "サイト経由の新規予約を月15件以上獲得",
+        "directionNotes": "夜の月明かりのような、黒と銀の静謐な雰囲気にしたい。髪の美しさが映えるダーク背景で。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: 世界観設計", "duration": "30分", "description": "黒背景×月光銀×淡桃の配色とCrimson Proフォントの組み合わせを確認。", "deliverable": "カラー・フォントメモ"},
+          {"title": "Step 2: HTML骨組み", "duration": "60分", "description": "ヘッダー→ヒーロー→スタイリスト→メニュー→ギャラリー→アクセス→フッター。", "deliverable": "プレーンHTML"},
+          {"title": "Step 3: ダーク配色", "duration": "90分", "description": "黒背景に銀テキスト。スタイリストカード（丸写真）、メニュー表。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: ギャラリー＋CTA", "duration": "120分", "description": "2×2ギャラリーGrid、ホバーズーム、予約CTAボタン。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ", "duration": "60分", "description": "ギャラリー・スタイリストカードの列数調整。モバイルCTA最適化。", "deliverable": "完成版"}
+        ],
+        "checklist": ["スタイリスト写真が丸形で表示される", "メニュー価格表が読みやすい", "ギャラリーが2×2グリッド", "予約CTAが目立つ", "ダーク配色のコントラストが十分", "PCで崩れない", "スマホで崩れない", "月光のような上品さが表現されている"],
+        "submission": {"method": "Discord #提出-service チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "S02",
@@ -398,7 +971,33 @@
       "techStack": ["HTML", "CSS"],
       "freelanceValue": "ジム・ヨガスタジオ・パーソナル系。相場：150,000〜300,000円",
       "demoUrl": "/demo/S02-pilates-studio/",
-      "thumbnail": "/thumbnails/S02.jpg"
+      "thumbnail": "/thumbnails/S02.jpg",
+      "client": {
+        "companyName": "PILATES STUDIO FORM",
+        "industry": "フィットネス・ピラティス",
+        "contactPerson": "藤原 沙織",
+        "contactRole": "代表インストラクター",
+        "projectType": "新規制作",
+        "budget": 250000,
+        "deadline": "1ヶ月",
+        "background": "恵比寿にオープンするピラティス専門スタジオ。体験レッスンの集客が最優先。ストイックで品のある世界観で、意識の高い30-40代女性をターゲットにしたい。",
+        "requirements": ["週間スケジュール表（曜日×時間帯）", "料金プラン比較（3プラン）", "体験申込フォーム", "インストラクター紹介"],
+        "personality": "ストイック、身体の美学にこだわる、余白を大切にする",
+        "mustAvoid": ["ガチガチのジム感", "マッチョ系の雰囲気", "安っぽいスポーツクラブ感"],
+        "successMetric": "体験レッスンの申込を月30件以上",
+        "directionNotes": "BDC PilatesやPure Pilatesのような、余白が効いたストイックなデザインが理想です。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: スケジュール表設計", "duration": "40分", "description": "7曜日×時間帯のテーブル構造、クラス種別の色分けを計画。", "deliverable": "テーブル設計図"},
+          {"title": "Step 2: HTML構造", "duration": "90分", "description": "ヒーロー→About→スケジュール→プラン→体験申込→インストラクター→アクセス。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: ストイック配色", "duration": "90分", "description": "オフホワイト×テラコッタ配色。Libre Caslon Display見出し。強い余白。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: テーブル＋フォーム", "duration": "120分", "description": "スケジュールテーブルのスタイリング、プランカード比較、体験フォーム。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ", "duration": "60分", "description": "テーブルの横スクロール、プランカードの縦並び、フォームの調整。", "deliverable": "完成版"}
+        ],
+        "checklist": ["スケジュールテーブルが曜日×時間帯で表示される", "クラス種別が分かりやすい", "3プランが比較しやすく並んでいる", "おすすめプランが強調されている", "体験申込フォームが動作する", "インストラクター紹介がある", "PCで崩れない", "スマホでテーブルが見やすい"],
+        "submission": {"method": "Discord #提出-service チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "S03",
@@ -413,7 +1012,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "ブライダル・ホテル系高単価案件。相場：300,000〜700,000円",
       "demoUrl": "/demo/S03-wedding-belle/",
-      "thumbnail": "/thumbnails/S03.jpg"
+      "thumbnail": "/thumbnails/S03.jpg",
+      "client": {
+        "companyName": "Wedding Belle",
+        "industry": "ブライダル・結婚式場",
+        "contactPerson": "白石 麗奈",
+        "contactRole": "支配人",
+        "projectType": "リニューアル",
+        "budget": 600000,
+        "deadline": "2ヶ月",
+        "background": "軽井沢のクラシカルな結婚式場。既存サイトがテンプレ感が強く、式場の格とミスマッチ。フランスの古城のような世界観で、上質なカップルを惹きつけたい。",
+        "requirements": ["フルスクリーンヒーローにパララックス効果", "3つのウェディングプラン比較", "ブライダルフェア日程と予約導線", "カップルの声（テスティモニアル）", "相談予約フォーム"],
+        "personality": "完璧主義、フランス文化への造詣が深い、最高の一日を演出する使命感",
+        "mustAvoid": ["チープなテンプレート感", "ポップな印象", "情報詰め込み"],
+        "successMetric": "ブライダルフェア予約を月20組以上、成約率30%以上",
+        "directionNotes": "The Treat DressingやHatsuko Endoのような、ため息が出るほど美しいサイトにしてほしい。金とクリムゾンで。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: エディトリアル設計", "duration": "60分", "description": "パララックスヒーロー、プラン比較、ギャラリー構成、フォーム仕様を設計。", "deliverable": "ページ構成図"},
+          {"title": "Step 2: HTML構造", "duration": "120分", "description": "ヒーロー→コンセプト→プラン→ギャラリー→フェア→テスティモニアル→予約フォーム→アクセス。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: ロマンティックCSS", "duration": "150分", "description": "象牙×深紅×ゴールド。Instrument Serif見出し。パララックスヒーロー。マサンリーギャラリー。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: アニメ＋フォーム", "duration": "120分", "description": "スクロールfade-in（IntersectionObserver）、予約フォーム、ブライダルフェアカード。", "deliverable": "ほぼ完成形"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "90分", "description": "パララックスのモバイル対応、ギャラリー列数調整、フォームの最適化。", "deliverable": "完成版"}
+        ],
+        "checklist": ["パララックスヒーローが動作する", "3プランが比較しやすい", "ギャラリーがマサンリー風に配置", "ブライダルフェア日程が表示される", "テスティモニアルにカップル写真がある", "予約フォームが動作する", "スクロールアニメーションが動く", "PCで崩れない", "スマホで崩れない", "古城のような気品が表現されている"],
+        "submission": {"method": "Discord #提出-service チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "S04",
@@ -428,7 +1053,33 @@
       "techStack": ["HTML", "CSS", "JS"],
       "freelanceValue": "教育系スクール・オンラインスクール。相場：200,000〜500,000円",
       "demoUrl": "/demo/S04-eikaiwa-first/",
-      "thumbnail": "/thumbnails/S04.jpg"
+      "thumbnail": "/thumbnails/S04.jpg",
+      "client": {
+        "companyName": "Eikaiwa First株式会社",
+        "industry": "英会話スクール",
+        "contactPerson": "伊藤 大輔",
+        "contactRole": "スクール長",
+        "projectType": "リニューアル",
+        "budget": 380000,
+        "deadline": "1ヶ月",
+        "background": "渋谷の英会話スクール。生徒数が頭打ちで、Web経由の体験レッスン申込を増やしたい。講師の多国籍さとコースの多様性が強み。",
+        "requirements": ["多国籍な講師陣のカード紹介", "4コースの分かりやすい比較", "料金プラン3段階", "受講生の声", "体験レッスンCTAに目を引くアニメーション"],
+        "personality": "国際感覚豊か、教育への情熱、マーケティングにも明るい",
+        "mustAvoid": ["古い英会話教室のイメージ", "日本ローカル感", "子供向けすぎるポップさ"],
+        "successMetric": "体験レッスン申込を月50件以上（現状の2倍）",
+        "directionNotes": "BerlitzやECCのような国際的な印象で。NYTのような雑誌風タイポグラフィが理想。講師の多様性を前面に。"
+      },
+      "direction": {
+        "steps": [
+          {"title": "Step 1: コンテンツ設計", "duration": "60分", "description": "4コース×4講師×3プランの情報整理。CTA動線の設計。", "deliverable": "コンテンツマップ"},
+          {"title": "Step 2: HTML構造", "duration": "120分", "description": "ヒーロー→コース→講師→料金→受講生の声→体験CTA→FAQ→アクセス。", "deliverable": "完全なHTML"},
+          {"title": "Step 3: 国際的CSS", "duration": "120分", "description": "深青×白×レンガ赤。Instrument Serif英字見出し。コースカード色分け。", "deliverable": "ビジュアル完成"},
+          {"title": "Step 4: アニメ＋FAQ", "duration": "90分", "description": "CTAパルスアニメーション（@keyframes）、FAQ開閉、スクロールfade-in。", "deliverable": "インタラクション完成"},
+          {"title": "Step 5: レスポンシブ＋仕上げ", "duration": "90分", "description": "講師カード・コースカードの列数調整、料金表のモバイル対応。", "deliverable": "完成版"}
+        ],
+        "checklist": ["4コースがカード形式で表示される", "4講師が国籍旗付きで紹介されている", "料金プラン3段階が比較しやすい", "受講生の声に引用符装飾がある", "体験CTAにパルスアニメーションが効いている", "FAQが開閉する", "PCで崩れない", "スマホで崩れない", "国際的な雑誌感が表現されている"],
+        "submission": {"method": "Discord #提出-service チャンネルに投稿", "format": ["デプロイURL", "GitHubリポジトリURL", "工夫した点3つ", "クライアントへの提案メッセージ案"]}
+      }
     },
     {
       "id": "P01",

@@ -4,7 +4,7 @@
 
 | 用途 | URL | 備考 |
 |------|-----|------|
-| Work 01（フレグランス） | `https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1000&q=80` | large card |
+| Work 01（フレグランス） | `https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=1000&q=80` | large card |
 | Work 02（オーディオ） | `https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80` | — |
 | Work 03（空間） | `https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&q=80` | — |
 | Work 04（エディトリアル） | `https://images.unsplash.com/photo-1544967082-d9d25d867d66?w=1000&q=80` | large card |
