@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { useRef, useState, useEffect } from "react";
 import type { Challenge, Category, Level } from "@/lib/types";
 import CategoryBadge from "./CategoryBadge";
 import LevelBadge from "./LevelBadge";
@@ -10,6 +13,9 @@ interface ChallengeCardProps {
   variant?: "light" | "dark";
 }
 
+const IFRAME_W = 1920;
+const IFRAME_H = 1080;
+
 export default function ChallengeCard({
   challenge,
   category,
@@ -18,6 +24,26 @@ export default function ChallengeCard({
 }: ChallengeCardProps) {
   const isDark = variant === "dark";
   const demoSrc = `/demo/${challenge.id}-${challenge.slug}/index.html`;
+  const containerRef = useRef<HTMLDivElement>(null);
+  const [scale, setScale] = useState(0.22);
+
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el) return;
+
+    const update = () => {
+      const w = el.offsetWidth;
+      const h = el.offsetHeight;
+      const sx = w / IFRAME_W;
+      const sy = h / IFRAME_H;
+      setScale(Math.max(sx, sy));
+    };
+
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
 
   return (
     <Link
@@ -29,14 +55,17 @@ export default function ChallengeCard({
       }`}
     >
       {/* Thumbnail — iframe preview */}
-      <div className={`relative aspect-[16/9] overflow-hidden ${isDark ? "bg-white/5" : "bg-bg2"}`}>
+      <div
+        ref={containerRef}
+        className={`relative aspect-[16/9] overflow-hidden ${isDark ? "bg-white/5" : "bg-bg2"}`}
+      >
         <iframe
           src={demoSrc}
           className="absolute top-0 left-0 pointer-events-none select-none border-0"
           style={{
-            width: "1440px",
-            height: "810px",
-            transform: "scale(0.278)",
+            width: `${IFRAME_W}px`,
+            height: `${IFRAME_H}px`,
+            transform: `scale(${scale})`,
             transformOrigin: "top left",
           }}
           loading="lazy"
